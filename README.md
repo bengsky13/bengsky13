@@ -17,6 +17,12 @@ I am a cybersecurity enthusiast actively participating in Capture The Flag (CTF)
 | Top 6 | **CYBER BREAKER SEASON 2** | [**CYBER BREAKER - Peris.AI**](https://www.instagram.com/cyberbreaker_id/) — PLAY AS Gapapa Kalah Yang Penting Kalah | ![][web]  |
 | Top 10 | **CDDC BRAINHACK 2025** | [**BRAINHACK BY DSTA SINGAPORE GOV**](https://www.dsta.gov.sg/brainhack) — PLAY AS SNI| ![][web] |
 
+### CVE
+
+| | | |
+|---|---|:---:|
+| **CVE-2026-109829** | [**undici (Node.js HTTP client)**](https://nvd.nist.gov/vuln/detail/CVE-2026-109829) — Cache poisoning and cross-user data disclosure via cross-origin redirects (CVSS 7.4 High, CWE-346 / CWE-524). Credited as reporter. Fixed in 7.30.1 and 8.12.2. [Advisory](https://github.com/nodejs/undici/security/advisories/GHSA-4w7w-5xrc-9h26) | ![][web] |
+
 ### CTF Writeup
 
 | | | |
