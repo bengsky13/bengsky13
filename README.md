@@ -21,6 +21,7 @@ I am a cybersecurity enthusiast actively participating in Capture The Flag (CTF)
 
 | | | |
 |---|---|:---:|
+| **CVE-2026-153239** | [**Google Chrome**](https://nvd.nist.gov/vuln/detail/CVE-2026-153239) — A buffer overflow in the Device component could let a malicious peripheral run code outside the browser sandbox (High, CWE-122). Credited as reporter. Fixed in 159.0.8154.107. [Advisory](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) | ![][web] |
 | **CVE-2026-109829** | [**undici (Node.js HTTP client)**](https://nvd.nist.gov/vuln/detail/CVE-2026-109829) — Cache poisoning and cross-user data disclosure via cross-origin redirects (CVSS 7.4 High, CWE-346 / CWE-524). Credited as reporter. Fixed in 7.30.1 and 8.12.2. [Advisory](https://github.com/nodejs/undici/security/advisories/GHSA-4w7w-5xrc-9h26) | ![][web] |
 
 ### CTF Writeup
