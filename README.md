@@ -13,6 +13,7 @@ I am a cybersecurity enthusiast actively participating in Capture The Flag (CTF)
 |---|---|---|:---:|
 | 1st | **MUNCH CTF 2026** | [**mymun**](https://mymun.com/conferences/munch-ctf-2026) — PLAY AS SKSD | Attack & Defense |
 | 1st | **International Battle of Hackers (IBOH 2026)** | [**APU Battle of Hackers**](https://battleofhackers.com/) — PLAY AS PETIR | Attack & Defense |
+| 1st | **Country-to-Country (C2C) CTF 2026** | [**INCS-CoE**](https://incs-coe.org/indonesia-2026-country-2-country-c2c-capture-the-flag-ctf/) — PLAY AS MeTwo | Grand Final |
 | 1st | **TryHackMe Industrial Intrusion Student Division!** | [**TryHackMe**](https://tryhackme.com/industrial-intrusion) — PLAY AS SNI | ![][web] |
 | 2nd | **SAS CTF 2025 Finals** | [**CTFTIME**](https://ctftime.org/event/2811/) — PLAY AS SKSD | Attack & Defense |
 | 2nd | **RISE THE RANGER 2025** | [**SATSIBER**](https://satsiber-tni.mil.id/hasil-akhir-final-attack-defence-rise-the-ranger-202509281295) — PLAY AS BENGSKY ACADEMY | ![][web] |
