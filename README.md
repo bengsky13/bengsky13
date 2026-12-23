@@ -11,7 +11,7 @@ I am a cybersecurity enthusiast actively participating in Capture The Flag (CTF)
 
 | | | | |
 |---|---|---|:---:|
-| 1st | **MUNch CTF 2026** | [**mymun**](https://mymun.com/conferences/munch-ctf-2026) — PLAY AS SKSD | Attack & Defense |
+| 1st | **MUNCH CTF 2026** | [**mymun**](https://mymun.com/conferences/munch-ctf-2026) — PLAY AS SKSD | Attack & Defense |
 | 1st | **International Battle of Hackers (IBOH 2026)** | [**APU Battle of Hackers**](https://battleofhackers.com/) — PLAY AS PETIR | Attack & Defense |
 | 1st | **TryHackMe Industrial Intrusion Student Division!** | [**TryHackMe**](https://tryhackme.com/industrial-intrusion) — PLAY AS SNI | ![][web] |
 | 2nd | **SAS CTF 2025** | [**CTFTIME**](https://ctftime.org/event/2811/) — PLAY AS SKSD | ![][web] |
